@@ -12,7 +12,7 @@ name = "k7s_core"
 [dependencies]
 # Shared dependency umbrella. Local monorepo dev overrides this via the
 # [patch] in the root Cargo.toml; standalone consumers resolve from git.
-k7s-deps = { git = "https://github.com/yi-nology/k7s-deps.git" }
+k7s-deps = { git = "https://github.com/kube-mate/k7s-deps.git" }
 
 # Proc-macro dependencies (must be in extern prelude)
 serde = { version = "1", features = ["derive"] }
